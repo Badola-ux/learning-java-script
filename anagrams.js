@@ -17,7 +17,7 @@ if(str1.length == str2.length){
     let isAnagram = true;
     //check the character of the second string
     for(let i = 0; i < str2.length; i++){
-        if(frequency[str2[i]]){
+        if(frequency[str2[i]] > 0){
             frequency[str2[i]] = frequency[str2[i]] - 1
         } else{
             isAnagram = false;
